@@ -1,0 +1,6 @@
+Hello, this is my first line!
+Writing to a file using Python.
+Appendedline
+firstline
+secondline
+thirdline

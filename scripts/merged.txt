@@ -1,0 +1,17 @@
+The rain fell in silver threads, weaving silence between two strangers who shared the same bench but not the same world.
+
+She carried her dreams in a small notebook, its pages worn but still brimming with galaxies only she could see.
+
+Every locked door in the old house seemed to whisper her name, daring her to turn the key.
+
+He wasn’t afraid of the storm outside, but of the calm within him that followed every goodbye.
+
+In the city of endless lights, she searched not for brightness, but for the one shadow that felt like home.
+
+Hello, this is my first line!
+Writing to a file using Python.
+Appendedline
+firstline
+secondline
+thirdline
+

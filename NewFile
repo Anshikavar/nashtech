@@ -1,0 +1,27 @@
+# QA postgres backup
+PGPASSWORD=kNtI9Ad3jS pg_dumpall -U postgres -h 34.122.0.52 -p 5433 -v -f qa-postgres-03-mar.sql
+
+# Prod postgres backup
+PGPASSWORD=kNtI9Ad3jS pg_dumpall -U postgres -h 34.122.0.52 -p 5432 -v -f prod-postgres-03-mar.sql
+
+# qa-Zip file
+tar -cvzf qa-postgres-03-mar.tar.gz qa-postgres-03-mar.sql
+
+#prod-zip file
+tar -cvzf prod-postgres-03-mar.tar.gz prod-postgres-03-mar.sql
+
+
+
+# For qa-mongodb
+
+mongodump --host 34.122.0.52 --port 27018  --username myAdmin --password techhub2020_! --authenticationDatabase admin --archive=qa-mongo-dump-03-mar.archive --forceTableScan
+ 
+tar -cvzf qa-mongo-dump-03-mar.tar.gz qa-mongo-dump-03-mar.archive
+ 
+# For prod-mongodb
+
+mongodump --host 34.122.0.52 --port 27017  --username myAdmin --password techhub2020_! --authenticationDatabase admin --archive=prod-mongo-dump-03-mar.archive --forceTableScan
+ 
+ 
+tar -cvzf prod-mongo-dump-03-mar.tar.gz prod-mongo-dump-03-mar.archive
+ 
